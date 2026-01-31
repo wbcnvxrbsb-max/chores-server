@@ -1,0 +1,21 @@
+{
+  "name": "chores-server",
+  "version": "1.0.0",
+  "description": "Local chores management server",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "setup": "node setup.js",
+    "backup": "node backup.js",
+    "install-autostart": "node install-autostart.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "body-parser": "^1.20.2",
+    "sqlite3": "^5.1.6",
+    "bcryptjs": "^2.4.3",
+    "jsonwebtoken": "^9.0.2",
+    "moment": "^2.29.4"
+  }
+}
